@@ -1,0 +1,33 @@
+html, body {
+    margin: 0;
+}
+
+header {
+    background-color: #e9e9e9;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+}
+
+.subtitle, #title {
+    grid-column: 2;
+
+    justify-self: center;
+    align-items: center;
+}
+
+#title {
+    grid-row: 1;
+}
+
+.subtitle {
+    grid-row: 2;
+}
+
+.logo {
+    grid-row: 1/3;
+    grid-column: 1;
+    justify-self: flex-start;
+    margin-left: 10%;
+    align-self: center;
+}
